@@ -2,21 +2,6 @@
 
 This project predicts which passengers survived the Titanic disaster using machine learning.
 
-## Project Structure
-
-```
-KaggleTitanic/
-├── data/
-│   ├── train.csv          # Training data with survival labels
-│   ├── test.csv           # Test data (no survival labels)
-│   ├── gender_submission.csv  # Sample submission file
-│   └── submission.csv     # Generated predictions (created after running script)
-├── titanic/
-│   └── Titanic.py         # Main prediction script
-├── requirements.txt       # Python dependencies
-└── README.md             # This file
-```
-
 ## Setup
 
 1. Install dependencies:
@@ -41,7 +26,7 @@ python Titanic.py
 
 1. **Data Loading**: Loads training and test datasets
 2. **Data Exploration**: Shows basic statistics and missing values
-3. **Feature Engineering**: 
+3. **Features**: 
    - Extracts titles from names (Mr, Mrs, Miss, Master, etc.)
    - Creates family size feature
    - Identifies passengers traveling alone
@@ -72,11 +57,4 @@ The script generates:
 - `data/submission.csv`: Predictions for the test set in Kaggle submission format
 - Console output with model performance and survival analysis
 
-## Next Steps
-
-- Experiment with different features
-- Try more advanced models (XGBoost, Neural Networks)
-- Perform more sophisticated feature engineering
-- Tune hyperparameters
-- Use ensemble methods
-
+## Improvements
