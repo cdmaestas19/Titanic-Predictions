@@ -28,8 +28,6 @@ print(f"Training set shape: {train_df.shape}")
 print(f"Test set shape: {test_df.shape}")
 print("\nFirst few rows of training data:")
 print(train_df.head())
-print("\nTraining data info:")
-print(train_df.info())
 print("\nMissing values in training data:")
 print(train_df.isnull().sum())
 print("\nSurvival rate:")
@@ -92,7 +90,7 @@ def create_features(df):
 
 # Prepare the data
 print("\n" + "="*50)
-print("Feature Engineering...")
+print("Features...")
 print("="*50)
 
 train_processed = create_features(train_df)
