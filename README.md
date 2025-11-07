@@ -1,6 +1,7 @@
-# Titanic Survival Prediction Project
+# Titanic Survival Prediction Kaggle
 
-This project predicts which passengers survived the Titanic disaster using machine learning.
+This project predicts which passengers were more likely to
+survive the titanic.
 
 ## Setup
 
